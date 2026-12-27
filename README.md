@@ -38,16 +38,6 @@ Hago herramientas que resuelven problemas de negocios: **automatización, inteli
 
 ---
 
-### Agentes "Recordar" y "Volver" (prototipo)
-
-**El problema:** hay que acordarse de avisar a quien tiene cita y a quien dejó de venir.
-
-**La solución:** dos programas en Python donde las reglas deciden a quién escribir y la IA redacta el mensaje. Todavía no están conectados a datos reales ni envían mensajes.
-
-[Ver el proyecto completo](https://github.com/Tango0562/agentes-ia-vitrina)
-
----
-
 ### Bot de gastos por Telegram
 
 **El problema:** anotar gastos en una hoja de cálculo desde el teléfono es incómodo y se termina abandonando.
@@ -64,6 +54,16 @@ Hago herramientas que resuelven problemas de negocios: **automatización, inteli
 <img src="https://raw.githubusercontent.com/Tango0562/bot-gastos-vitrina/main/capturas/flujo-make.png" width="800" alt="Flujo en Make">
 
 [Ver el proyecto completo](https://github.com/Tango0562/bot-gastos-vitrina)
+
+---
+
+### Agentes "Recordar" y "Volver" (prototipo)
+
+**El problema:** hay que acordarse de avisar a quien tiene cita y a quien dejó de venir.
+
+**La solución:** dos programas en Python donde las reglas deciden a quién escribir y la IA redacta el mensaje. Todavía no están conectados a datos reales ni envían mensajes.
+
+[Ver el proyecto completo](https://github.com/Tango0562/agentes-ia-vitrina)
 
 ---
 
