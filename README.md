@@ -48,8 +48,27 @@ Hago herramientas que resuelven problemas de negocios: **automatización, inteli
 
 ---
 
+### Bot de gastos por Telegram
+
+**El problema:** anotar gastos en una hoja de cálculo desde el teléfono es incómodo y se termina abandonando.
+
+**La solución:**
+- Se escribe el gasto en un mensaje normal y queda anotado en Google Sheets.
+- Si falta un dato, el bot lo pregunta.
+- Da resúmenes del día, la semana o el mes.
+
+| Registrar y borrar | Resúmenes |
+|---|---|
+| <img src="https://raw.githubusercontent.com/Tango0562/bot-gastos-vitrina/main/capturas/telegram-registro.png" width="280" alt="Registro y borrado de un gasto"> | <img src="https://raw.githubusercontent.com/Tango0562/bot-gastos-vitrina/main/capturas/telegram-resumen.png" width="280" alt="Resumen de gastos"> |
+
+<img src="https://raw.githubusercontent.com/Tango0562/bot-gastos-vitrina/main/capturas/flujo-make.png" width="800" alt="Flujo en Make">
+
+[Ver el proyecto completo](https://github.com/Tango0562/bot-gastos-vitrina)
+
+---
+
 ## Herramientas que aparecen en estos proyectos
 
-HTML, CSS, JavaScript, Python, Supabase (PostgreSQL), Cloudflare y GitHub Actions.
+Make, Telegram, Google Sheets, HTML, CSS, JavaScript, Python, Supabase (PostgreSQL), Cloudflare y GitHub Actions.
 
-Las capturas usan datos inventados. El código de los proyectos es privado.
+Las capturas de la barbería y del agua usan datos inventados; las del bot son de sus pruebas. El código y la configuración de los proyectos son privados.
