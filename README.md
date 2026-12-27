@@ -1,6 +1,6 @@
 # Tango0562
 
-Hago herramientas que resuelven problemas de negocios pequeños: **automatización, inteligencia artificial y aplicaciones web para el teléfono**. Trabajo con ayuda de asistentes de IA para programar y revisar.
+Hago herramientas que resuelven problemas de negocios: **automatización, inteligencia artificial y aplicaciones web para el teléfono**. Trabajo con ayuda de asistentes de IA para programar y revisar.
 
 ## Proyectos
 
